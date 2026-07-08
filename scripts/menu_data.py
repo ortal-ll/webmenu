@@ -608,6 +608,7 @@ SECTIONS = [
     {
         "title": _t("Супы", "Сорпалар", "Soups", "汤品"),
         "layout": "double-col",
+        "col_split": 3,
         "items": [
             {
                 "name": _t(
