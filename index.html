@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="theme-color" content="#fdfdf9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Fergana</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home-page">
+  <div id="loadingScreen" class="loading-screen">
+    <div class="loader-logo">Fergana</div>
+    <div class="loader-line"></div>
+    <div class="loader-spinner">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+
+  <main id="langScreen" class="lang-screen" aria-label="Выбор языка">
+    <header class="lang-header">
+      <h1 class="lang-logo">Fergana</h1>
+      <p class="lang-tagline">Kazzhol</p>
+      <div class="lang-divider"></div>
+    </header>
+
+    <p class="lang-prompt">Выберите язык · Choose language</p>
+
+    <nav class="lang-buttons" aria-label="Языки меню">
+      <a href="menu/kk.html" class="lang-btn" lang="kk">
+        <span class="lang-btn-label">
+          <span class="lang-btn-native">Қазақша</span>
+          <span class="lang-btn-sub">Қазақ тіліндегі мәзір</span>
+        </span>
+        <span class="lang-btn-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="menu/ru.html" class="lang-btn" lang="ru">
+        <span class="lang-btn-label">
+          <span class="lang-btn-native">Русский</span>
+          <span class="lang-btn-sub">Меню на русском</span>
+        </span>
+        <span class="lang-btn-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="menu/en.html" class="lang-btn" lang="en">
+        <span class="lang-btn-label">
+          <span class="lang-btn-native">English</span>
+          <span class="lang-btn-sub">Menu in English</span>
+        </span>
+        <span class="lang-btn-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="menu/zh.html" class="lang-btn" lang="zh-Hans">
+        <span class="lang-btn-label">
+          <span class="lang-btn-native">中文</span>
+          <span class="lang-btn-sub">中文菜单</span>
+        </span>
+        <span class="lang-btn-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+
+    <footer class="lang-footer">Fergana · Kazzhol</footer>
+  </main>
+
+  <script src="js/loader.js"></script>
+  <script src="js/touch.js"></script>
+  <script>
+    FerganaLoader.init({ nextScreenId: 'langScreen', delay: 2400 });
+  </script>
+</body>
+</html>
