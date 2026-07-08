@@ -129,7 +129,7 @@ def build_page(lang):
   </div>
 
   <article id="menuContainer" class="menu-container">
-    <a href="../index.html" class="back-link">{esc(meta['back'])}</a>
+    <a href="../index.html" class="back-link" onclick="FerganaNav.markFastHome()">{esc(meta['back'])}</a>
 
     <header class="menu-header">
       <h1 class="restaurant-name">Fergana</h1>
@@ -148,7 +148,7 @@ def build_page(lang):
   <script src="../js/loader.js"></script>
   <script src="../js/touch.js"></script>
   <script>
-    FerganaLoader.init({{ nextScreenId: 'menuContainer', delay: 1800 }});
+    FerganaLoader.init({{ nextScreenId: 'menuContainer', mode: 'menu' }});
   </script>
 </body>
 </html>

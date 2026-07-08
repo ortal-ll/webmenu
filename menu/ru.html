@@ -21,7 +21,7 @@
   </div>
 
   <article id="menuContainer" class="menu-container">
-    <a href="../index.html" class="back-link">← Языки</a>
+    <a href="../index.html" class="back-link" onclick="FerganaNav.markFastHome()">← Языки</a>
 
     <header class="menu-header">
       <h1 class="restaurant-name">Fergana</h1>
@@ -1252,7 +1252,7 @@
   <script src="../js/loader.js"></script>
   <script src="../js/touch.js"></script>
   <script>
-    FerganaLoader.init({ nextScreenId: 'menuContainer', delay: 1800 });
+    FerganaLoader.init({ nextScreenId: 'menuContainer', mode: 'menu' });
   </script>
 </body>
 </html>

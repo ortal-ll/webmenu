@@ -31,7 +31,7 @@
     <p class="lang-prompt">Выберите язык · Choose language</p>
 
     <nav class="lang-buttons" aria-label="Языки меню">
-      <a href="menu/kk.html" class="lang-btn" lang="kk">
+      <a href="menu/kk.html" class="lang-btn" lang="kk" onclick="FerganaNav.markFastMenu()">
         <span class="lang-btn-label">
           <span class="lang-btn-native">Қазақша</span>
           <span class="lang-btn-sub">Қазақ тіліндегі мәзір</span>
@@ -39,7 +39,7 @@
         <span class="lang-btn-arrow" aria-hidden="true">→</span>
       </a>
 
-      <a href="menu/ru.html" class="lang-btn" lang="ru">
+      <a href="menu/ru.html" class="lang-btn" lang="ru" onclick="FerganaNav.markFastMenu()">
         <span class="lang-btn-label">
           <span class="lang-btn-native">Русский</span>
           <span class="lang-btn-sub">Меню на русском</span>
@@ -47,7 +47,7 @@
         <span class="lang-btn-arrow" aria-hidden="true">→</span>
       </a>
 
-      <a href="menu/en.html" class="lang-btn" lang="en">
+      <a href="menu/en.html" class="lang-btn" lang="en" onclick="FerganaNav.markFastMenu()">
         <span class="lang-btn-label">
           <span class="lang-btn-native">English</span>
           <span class="lang-btn-sub">Menu in English</span>
@@ -55,7 +55,7 @@
         <span class="lang-btn-arrow" aria-hidden="true">→</span>
       </a>
 
-      <a href="menu/zh.html" class="lang-btn" lang="zh-Hans">
+      <a href="menu/zh.html" class="lang-btn" lang="zh-Hans" onclick="FerganaNav.markFastMenu()">
         <span class="lang-btn-label">
           <span class="lang-btn-native">中文</span>
           <span class="lang-btn-sub">中文菜单</span>
@@ -70,7 +70,7 @@
   <script src="js/loader.js"></script>
   <script src="js/touch.js"></script>
   <script>
-    FerganaLoader.init({ nextScreenId: 'langScreen', delay: 2400 });
+    FerganaLoader.init({ nextScreenId: 'langScreen', mode: 'home' });
   </script>
 </body>
 </html>
